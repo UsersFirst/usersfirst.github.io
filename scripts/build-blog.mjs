@@ -111,7 +111,7 @@ function pageShell({ title, description, bodyClass, content, canonical, ogType =
       <nav class="site-nav-links">
         <a href="/blog/">Blog</a>
         <a href="/games/">Games</a>
-        <a href="/crypto/">Crypto</a>
+        <a href="/finance/">Finance</a>
         <a href="/ai/">AI</a>
       </nav>
     </div>
@@ -132,7 +132,7 @@ ${content}
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/blog/feed.xml">RSS</a></li>
           <li><a href="/games/">Games</a></li>
-          <li><a href="/crypto/">Crypto</a></li>
+          <li><a href="/finance/">Finance</a></li>
           <li><a href="/ai/">AI</a></li>
         </ul>
       </div>

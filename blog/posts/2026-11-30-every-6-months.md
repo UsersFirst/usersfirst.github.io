@@ -96,10 +96,10 @@ evenings, and AI working alongside me.
 - **More games at House Tandem:** Discord Activities you play with your phone,
   like [7, 11, Doubles](https://dice.housetandem.com) and
   [Carnival Dozer](https://coins.housetandem.com), plus Timber Tandem on the way.
-- **Crypto on Base:** [stampd](https://stampd.usersfirst.com), soulbound
+- **Internet money on Base:** [stampd](https://stampd.usersfirst.com), soulbound
   attendance badges to replace POAP, and mferoll, a provably fair 3D dice game.
 - **This site:** usersfirst.com now has real pages for [AI](/ai/),
-  [Games](/games/) and [Crypto](/crypto/).
+  [Games](/games/) and [Finance](/finance/).
 
 I'll try to write more often than every six months. No promises. But if you
 want to hold me to it, the [RSS feed](/blog/feed.xml) will tell you when I do.
