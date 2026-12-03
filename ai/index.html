@@ -44,7 +44,30 @@
     </section>
 
     <section class="container">
-      <div class="info-grid fade-in">
+      <div class="project-list">
+        <article class="project-card fade-in">
+          <div class="project-head">
+            <div class="pillar-icon">&#x1F50E;</div>
+            <div>
+              <h2>olmo3-embed</h2>
+              <p class="project-sub">A fully open text-embedding model for search and retrieval.</p>
+            </div>
+          </div>
+          <p>Embedding models turn text into numbers so software can find what a question actually means, not just the words it shares. olmo3-embed builds one on top of OLMo 3, the open language model from the Allen Institute for AI, and is fully open: weights, training recipe and data choices.</p>
+          <ul class="project-points">
+            <li><strong>54.72 average nDCG@10 on all 15 BEIR tasks</strong>: rank 37 of 140 full-BEIR models in an October 2026 snapshot of the MTEB leaderboard.</li>
+            <li><strong>Human-written public data only</strong>: about 115k training examples, decontaminated against the BEIR test sets so the scores are honest.</li>
+            <li><strong>Efficient to train</strong>: a LoRA adapter on OLMo-3-7B, developed on a single desktop GPU and trained on Google Colab.</li>
+            <li><strong>Ready to use</strong>: published as a Sentence Transformers model under Apache-2.0, and loadable through the MTEB benchmark library.</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://huggingface.co/petegordon/olmo3-embed-7b" class="pillar-link">Model on Hugging Face &rarr;</a>
+            <a href="https://github.com/petegordon/olmo3-embed" class="pillar-link">github.com/petegordon/olmo3-embed &rarr;</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="info-grid info-grid-spaced fade-in">
         <div class="info-chip">
           <h3>Language models</h3>
           <p>Practical tools built on large language models: answering questions over your own documents, summarizing, drafting and reasoning through the busywork.</p>
@@ -62,22 +85,6 @@
           <p>We use AI in our own work too, like the image-to-3D pipeline that helped build Tandemonium's Victorian goose characters.</p>
           <a href="/games/" class="pillar-link">See our games &rarr;</a>
         </div>
-      </div>
-
-      <div class="project-list">
-        <article class="project-card fade-in">
-          <div class="project-head">
-            <div class="pillar-icon">&#x1F916;</div>
-            <div>
-              <h2>Coming soon</h2>
-              <p class="project-sub">New AI tools are on the way.</p>
-            </div>
-          </div>
-          <p>We're building our next AI tools now. Follow along in the Journal for build notes and early looks as they ship.</p>
-          <div class="project-links">
-            <a href="/blog/" class="pillar-link">Read the Journal &rarr;</a>
-          </div>
-        </article>
       </div>
 
       <p class="made-with fade-in">
