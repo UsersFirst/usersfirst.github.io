@@ -1,0 +1,144 @@
+/* ===== Section pages (AI, Games, Crypto) — extends style.css and blog.css ===== */
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 920px;
+  margin: 0 auto 2.5rem;
+}
+
+.info-chip {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-chip h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--accent-blue);
+}
+
+.info-chip p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.project-list {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 2.25rem;
+}
+
+.project-head {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.project-head .pillar-icon {
+  font-size: 3.5rem;
+  margin-bottom: 0;
+}
+
+.project-card h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.project-sub {
+  color: var(--accent-green);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.project-card > p {
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.project-points {
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+
+.project-points li {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  padding: 0.45rem 0 0.45rem 1.25rem;
+  position: relative;
+}
+
+.project-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.95rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-magenta);
+}
+
+.project-points strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.page-note {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  max-width: 620px;
+  margin: 2.5rem auto 0;
+}
+
+@media (max-width: 880px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+  }
+
+  .project-list {
+    max-width: 480px;
+  }
+
+  .project-card {
+    padding: 1.75rem;
+  }
+}
+
+.info-grid-spaced {
+  margin-top: 2.5rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.pillar-link.pillar-muted {
+  color: var(--text-muted);
+}
+
+.page-note a {
+  color: var(--accent-green);
+}

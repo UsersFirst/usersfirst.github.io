@@ -373,3 +373,19 @@ a.post-card:hover {
     gap: 1.1rem;
   }
 }
+
+/* Four nav links on narrow phones */
+@media (max-width: 480px) {
+  .site-nav-inner {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .site-nav-links {
+    gap: 1rem;
+  }
+
+  .site-nav-links a {
+    font-size: 0.85rem;
+  }
+}

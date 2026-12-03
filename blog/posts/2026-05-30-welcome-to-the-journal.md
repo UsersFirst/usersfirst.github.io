@@ -23,8 +23,8 @@ A few things you'll find here over time:
 - **Build notes** — the decisions, trade-offs, and occasional dead ends behind
   our AI and games projects.
 - **Field notes** — small ideas about design, craft, and putting users first.
-- **Releases** — when something new ships at `games.usersfirst.com` or
-  `ai.usersfirst.com`, you'll hear about it here first.
+- **Releases** — when something new ships at [usersfirst.com/games](/games/) or
+  [usersfirst.com/ai](/ai/), you'll hear about it here first.
 
 ## How this blog works
 

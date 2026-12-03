@@ -110,8 +110,9 @@ function pageShell({ title, description, bodyClass, content, canonical, ogType =
       </a>
       <nav class="site-nav-links">
         <a href="/blog/">Blog</a>
-        <a href="https://games.usersfirst.com">Games</a>
-        <a href="https://ai.usersfirst.com">AI</a>
+        <a href="/games/">Games</a>
+        <a href="/crypto/">Crypto</a>
+        <a href="/ai/">AI</a>
       </nav>
     </div>
   </header>
@@ -130,8 +131,9 @@ ${content}
         <ul class="footer-links">
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/blog/feed.xml">RSS</a></li>
-          <li><a href="https://games.usersfirst.com">Games</a></li>
-          <li><a href="https://ai.usersfirst.com">AI</a></li>
+          <li><a href="/games/">Games</a></li>
+          <li><a href="/crypto/">Crypto</a></li>
+          <li><a href="/ai/">AI</a></li>
         </ul>
       </div>
       <p class="footer-colophon" title="Psalm 150 — Praise the LORD! Praise God in his sanctuary; praise him in his mighty heavens! Praise him for his mighty deeds; praise him according to his excellent greatness! Praise him with trumpet sound; praise him with lute and harp! Praise him with tambourine and dance; praise him with strings and pipe! Praise him with sounding cymbals; praise him with loud clashing cymbals! Let everything that has breath praise the LORD! Praise the LORD!">Ps. 150</p>

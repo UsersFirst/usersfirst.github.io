@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto — Users First</title>
+  <meta name="description" content="Users First builds onchain software on Base: stampd attendance badges and mferoll, a provably fair dice game played with USDC.">
+  <meta property="og:title" content="Crypto — Users First">
+  <meta property="og:description" content="Onchain software on Base, with USDC: stampd and mferoll.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.usersfirst.com/crypto/">
+  <link rel="icon" type="image/png" href="/images/logos/usersfirst-logo_50x50.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+
+  <header class="site-nav">
+    <div class="container site-nav-inner">
+      <a href="/" class="site-nav-logo">
+        <img src="/images/logos/usersfirst-logo_646x220.png" alt="Users First">
+      </a>
+      <nav class="site-nav-links">
+        <a href="/blog/">Blog</a>
+        <a href="/games/">Games</a>
+        <a href="/crypto/">Crypto</a>
+        <a href="/ai/">AI</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="landing">
+    <section class="hero blog-hero">
+      <div class="hero-content fade-in">
+        <p class="blog-kicker">Users First Crypto</p>
+        <h1 class="blog-title">Onchain software, built for people</h1>
+        <p class="hero-tagline">We build on Base and use USDC so the people using our software get fast, cheap transactions and stable dollars, without having to think about the plumbing.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="info-grid fade-in">
+        <div class="info-chip">
+          <h3>Base</h3>
+          <p>An Ethereum Layer 2 network incubated by Coinbase. Transactions settle in seconds for a fraction of a cent, with Ethereum's security underneath. Everything we ship onchain lives on Base.</p>
+          <a href="https://base.org" class="pillar-link">base.org &rarr;</a>
+        </div>
+        <div class="info-chip">
+          <h3>USDC</h3>
+          <p>A fully reserved dollar stablecoin issued by Circle. One USDC is meant to equal one US dollar, so prices, deposits and payouts stay easy to understand.</p>
+          <a href="https://www.circle.com/usdc" class="pillar-link">circle.com/usdc &rarr;</a>
+        </div>
+      </div>
+
+      <div class="project-list">
+
+        <article class="project-card fade-in">
+          <div class="project-head">
+            <div class="pillar-icon">&#x1F3DF;&#xFE0F;</div>
+            <div>
+              <h2>stampd</h2>
+              <p class="project-sub">Proof you were there.</p>
+            </div>
+          </div>
+          <p>A simple, focused replacement for POAP. An organizer runs an event, attendees scan a QR code, and each one ends up holding a permanent, non-transferable keepsake badge tied to that event.</p>
+          <ul class="project-points">
+            <li><strong>Soulbound ERC-1155 badges on Base</strong>: one collection where each token is an event, and badges stay with the person who earned them.</li>
+            <li><strong>Attendees never pay gas</strong>: they sign a free message, claims get batched, and the organizer's per-event funds pay for the mint.</li>
+            <li><strong>No wallet setup needed</strong>: badges go to Coinbase Smart Wallet addresses, so newcomers can claim from their phones.</li>
+            <li><strong>Anti-farming controls offchain</strong>: rotating QR codes, claim windows and limits run on Cloudflare Workers, while the badges themselves keep working without us.</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://stampd.usersfirst.com" class="pillar-link">stampd.usersfirst.com &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card fade-in">
+          <div class="project-head">
+            <div class="pillar-icon">&#x1F3B2;</div>
+            <div>
+              <h2>mferoll</h2>
+              <p class="project-sub">3D dice rolling on Base.</p>
+            </div>
+          </div>
+          <p>A 7/11 dice game with physics-driven 3D dice. Players deposit USDC (or WETH), roll for a small fixed stake, and winnings arrive straight in their wallet as Base community meme coins: mfercoin, BNKR and DRB.</p>
+          <ul class="project-points">
+            <li><strong>Provably fair</strong>: every roll uses Pyth Entropy verifiable randomness, so no one (including us) can rig the dice.</li>
+            <li><strong>Roll a 7 or 11</strong> to get your stake back plus a profit, and <strong>roll doubles</strong> for a bigger payout.</li>
+            <li><strong>Gasless rolls</strong>: ERC-4337 smart wallets and session keys let you keep rolling without approving a transaction each time.</li>
+            <li><strong>Open source</strong>: Solidity contracts built with Foundry and a Next.js and three.js front end.</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/petegordon/mferoll" class="pillar-link">github.com/petegordon/mferoll &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="page-note fade-in">Crypto involves real money and real risk. Only play or spend what you can afford to lose.</p>
+
+      <p class="made-with fade-in">
+        <span class="made-with-icon">&#x2764;&#xFE0F;</span>
+        Made with love in Columbus, Ohio &mdash; USA
+      </p>
+    </section>
+  </main>
+
+  <script src="/js/main.js"></script>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="/images/logos/usersfirst-logo_646x220.png" alt="Users First">
+        </div>
+        <p class="footer-text">&copy; 2026 Users First, LLC. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/games/">Games</a></li>
+          <li><a href="/crypto/">Crypto</a></li>
+          <li><a href="/ai/">AI</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
