@@ -6,7 +6,14 @@
     <atom:link href="https://www.usersfirst.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on building AI &amp; games — from Columbus, Ohio.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:43:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:00:44 GMT</lastBuildDate>
+    <item>
+      <title>Every 6 Months</title>
+      <link>https://www.usersfirst.com/blog/every-6-months/</link>
+      <guid isPermaLink="true">https://www.usersfirst.com/blog/every-6-months/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Six months after promising &quot;a lot to share,&quot; here&#39;s the second entry: a Tandemonium playtest on Steam, an open embedding model, the research it led to, and the year AI CLIs took over software.</description>
+    </item>
     <item>
       <title>Welcome to the Users First Journal</title>
       <link>https://www.usersfirst.com/blog/welcome-to-the-users-first-journal/</link>

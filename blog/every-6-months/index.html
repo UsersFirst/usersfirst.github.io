@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Every 6 Months — Users First</title>
+  <meta name="description" content="Six months after promising &quot;a lot to share,&quot; here&#39;s the second entry: a Tandemonium playtest on Steam, an open embedding model, the research it led to, and the year AI CLIs took over software.">
+  <meta property="og:title" content="Every 6 Months — Users First">
+  <meta property="og:description" content="Six months after promising &quot;a lot to share,&quot; here&#39;s the second entry: a Tandemonium playtest on Steam, an open embedding model, the research it led to, and the year AI CLIs took over software.">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://www.usersfirst.com/blog/every-6-months/">
+  <link rel="alternate" type="application/rss+xml" title="Users First Blog" href="/blog/feed.xml">
+  <link rel="icon" type="image/png" href="/images/logos/usersfirst-logo_50x50.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/blog.css">
+</head>
+<body class="blog-page post-page">
+
+  <header class="site-nav">
+    <div class="container site-nav-inner">
+      <a href="/" class="site-nav-logo">
+        <img src="/images/logos/usersfirst-logo_646x220.png" alt="Users First">
+      </a>
+      <nav class="site-nav-links">
+        <a href="/blog/">Blog</a>
+        <a href="/games/">Games</a>
+        <a href="/crypto/">Crypto</a>
+        <a href="/ai/">AI</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="landing">
+    <article class="post container">
+      <a href="/blog/" class="post-back">&larr; All posts</a>
+      <header class="post-header fade-in">
+        <div class="post-card-meta">
+          <time datetime="2026-11-30">November 30, 2026</time>
+          <span class="post-card-dot">&middot;</span>
+          <span>4 min read</span>
+          <span class="post-card-dot">&middot;</span>
+          <span>Pete Gordon</span>
+        </div>
+        <h1>Every 6 Months</h1>
+        <p class="post-lede">Six months after promising &quot;a lot to share,&quot; here&#39;s the second entry: a Tandemonium playtest on Steam, an open embedding model, the research it led to, and the year AI CLIs took over software.</p>
+        <div class="post-tags"><span class="post-tag">update</span><span class="post-tag">games</span><span class="post-tag">ai</span></div>
+      </header>
+
+      <div class="post-body fade-in">
+<p>The first entry in this Journal ended with: <em>&quot;There&#39;s a lot we&#39;re excited to
+share — and this is just the first entry.&quot;</em></p>
+<p>That was May 30. Today is November 30. Exactly six months later, here is the
+second entry. At this pace you can mark your calendars: see you again around
+the end of May. 😅</p>
+<p>In my defense, it wasn&#39;t quiet. It was the opposite of quiet. So here&#39;s the
+catch-up.</p>
+<h2>Tandemonium: playtesting on Steam</h2>
+<p>Tandemonium is our tandem-bike physics game: Victorian geese, one wobbly bike,
+and Grandma&#39;s waiting. The captain steers, the stoker pedals, and physics does
+the rest.</p>
+<p>This year it grew a lot. It got local split-screen <strong>VERSUS</strong> racing, proper
+Steam Controller and gyro support, crash physics that send pylons spinning, and
+a flock of new 3D geese. It also got a studio of its own:
+<a href="https://housetandem.com">House Tandem</a>, which now makes all our games.</p>
+<p>The biggest step: <strong>Tandemonium is running a playtest on Steam.</strong> For those
+who know where to look, it&#39;s also playable on the web at
+<a href="https://tandemonium.housetandem.com">tandemonium.housetandem.com</a>. And the
+<strong>demo is coming very soon</strong>, ideally before the end of the year.</p>
+<p>In the meantime, you can
+<a href="https://store.steampowered.com/app/4482940/Tandemonium/">wishlist it on Steam</a>.</p>
+<h2>olmo3-embed: an open embedding model</h2>
+<p>On the AI side, I trained a text-embedding model. Embedding models turn text
+into numbers so search can find what a question <em>means</em>, not just the words it
+shares.</p>
+<p><a href="https://huggingface.co/petegordon/olmo3-embed-7b">olmo3-embed</a> is built on
+OLMo 3, the fully open language model from the Allen Institute for AI. It&#39;s a
+LoRA adapter on OLMo-3-7B, trained only on human-written public data that I
+cleaned against the benchmark&#39;s test sets, so the scores are honest.</p>
+<ul>
+<li><strong>54.72</strong> average nDCG@10 across all 15 BEIR retrieval tasks</li>
+<li><strong>Rank 37 of 140</strong> full-BEIR models on the MTEB leaderboard (October snapshot)</li>
+<li>Published on Hugging Face under Apache-2.0, and merged into the MTEB
+benchmark library so anyone can load and evaluate it</li>
+</ul>
+<p>Most of the development ran on one desktop GPU, with the big training runs on
+Google Colab. The whole recipe is on
+<a href="https://github.com/petegordon/olmo3-embed">GitHub</a>.</p>
+<h2>What came next: recursive generalization</h2>
+<p>Shipping the model raised a bigger question: <strong>which training data created a
+given feature or circuit inside a model?</strong> Data attribution can tell you which
+documents mattered, and interpretability can tell you how a circuit computes
+an answer, but linking the two is still an open research problem.</p>
+<p>OLMo 3 is one of the few models where you can even try, because Ai2 publishes
+the full training data and intermediate checkpoints. So the follow-up research
+compares three branches of the same model: <strong>OLMo 3 Base</strong>, the
+reasoning-tuned <strong>OLMo 3 Think</strong>, and <strong>olmo3-embed</strong>. The question is
+<em>recursive mathematical generalization</em>: does reasoning training teach the
+model new mathematical structures, or mostly teach it to compose the ones it
+already learned in pre-training? And does embedding training keep those same
+structures or reorganize them?</p>
+<p>It&#39;s a research proposal for now, not a result. You can follow along in
+<a href="https://github.com/petegordon/olmo3-embed/issues/2">issue #2</a>.</p>
+<h2>And what a year for AI</h2>
+<p>The story of 2026 is AI command-line tools and agent harnesses taking the
+software industry by storm. Not autocomplete in an editor, but agents in the
+terminal that read the codebase, run the tests, open the pull request and keep
+going. In a single year they went from a curiosity to how a lot of software
+gets built.</p>
+<p>I felt it firsthand. A Steam game, an embedding model, smart contracts on Base, a VR
+prototype, and this website, all from one small shop in Columbus. A few years
+ago that list would have needed a team. This year it needed good ideas, a lot of
+evenings, and AI working alongside me.</p>
+<h2>Also along the way</h2>
+<ul>
+<li><strong>More games at House Tandem:</strong> Discord Activities you play with your phone,
+like <a href="https://dice.housetandem.com">7, 11, Doubles</a> and
+<a href="https://coins.housetandem.com">Carnival Dozer</a>, plus Timber Tandem on the way.</li>
+<li><strong>Crypto on Base:</strong> <a href="https://stampd.usersfirst.com">stampd</a>, soulbound
+attendance badges to replace POAP, and mferoll, a provably fair 3D dice game.</li>
+<li><strong>This site:</strong> usersfirst.com now has real pages for <a href="/ai/">AI</a>,
+<a href="/games/">Games</a> and <a href="/crypto/">Crypto</a>.</li>
+</ul>
+<p>I&#39;ll try to write more often than every six months. No promises. But if you
+want to hold me to it, the <a href="/blog/feed.xml">RSS feed</a> will tell you when I do.</p>
+<p>&mdash; Pete, Columbus, Ohio</p>
+
+      </div>
+
+      <footer class="post-footer fade-in">
+        <a href="/blog/" class="pillar-link">&larr; Back to all posts</a>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="/images/logos/usersfirst-logo_646x220.png" alt="Users First">
+        </div>
+        <p class="footer-text">&copy; 2026 Users First, LLC. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/blog/feed.xml">RSS</a></li>
+          <li><a href="/games/">Games</a></li>
+          <li><a href="/crypto/">Crypto</a></li>
+          <li><a href="/ai/">AI</a></li>
+        </ul>
+      </div>
+      <p class="footer-colophon" title="Psalm 150 — Praise the LORD! Praise God in his sanctuary; praise him in his mighty heavens! Praise him for his mighty deeds; praise him according to his excellent greatness! Praise him with trumpet sound; praise him with lute and harp! Praise him with tambourine and dance; praise him with strings and pipe! Praise him with sounding cymbals; praise him with loud clashing cymbals! Let everything that has breath praise the LORD! Praise the LORD!">Ps. 150</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
